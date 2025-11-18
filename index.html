@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>G Force Tyres Aldershot | Auto Services & MOT Specialists</title>
+    <meta name="description" content="Professional vehicle maintenance in Aldershot. Expert MOT testing, tyre fitting, wheel alignment, brakes, suspension repairs and diagnostics. Call 01252 323077.">
+    <link rel="icon" href="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" type="image/png">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #c8102e;
+            --primary-dark: #a00d25;
+            --primary-light: #f8e8ea;
+            --dark: #1a1a1a;
+            --dark-light: #2d2d2d;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+            --gray-light: #e9ecef;
+            --max-width: 1200px;
+            --border-radius: 12px;
+            --border-radius-sm: 8px;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.12);
+            --transition: all 0.3s ease;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Inter', 'Roboto', sans-serif;
+            color: var(--dark);
+            background-color: #fff;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        h1, h2, h3, h4, h5 {
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+        }
+        
+        h2 {
+            font-size: 2.5rem;
+        }
+        
+        h3 {
+            font-size: 1.75rem;
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+        }
+        
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+        
+        a:hover {
+            color: var(--primary-dark);
+        }
+        
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: var(--border-radius-sm);
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-size: 1rem;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+            box-shadow: 0 4px 12px rgba(200, 16, 46, 0.3);
+        }
+        
+        .btn-primary:hover {
+            background-color: var(--primary-dark);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(200, 16, 46, 0.4);
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+        }
+        
+        .btn-outline:hover {
+            background-color: white;
+            color: var(--primary);
+            transform: translateY(-2px);
+        }
+        
+        .section {
+            padding: 100px 0;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+        
+        .section-title {
+            color: var(--primary);
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+            display: block;
+        }
+        
+        .section-subtitle {
+            color: var(--gray);
+            font-size: 1.2rem;
+        }
+        
+        /* Header */
+        header {
+            background-color: var(--dark);
+            color: white;
+            padding: 18px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .logo img {
+            height: 50px;
+        }
+        
+        .logo-text {
+            font-weight: 700;
+            font-size: 1.2rem;
+            line-height: 1.3;
+        }
+        
+        .logo-text small {
+            display: block;
+            font-weight: 400;
+            font-size: 0.8rem;
+            opacity: 0.8;
+        }
+        
+        .nav-desktop {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        .nav-links a {
+            color: white;
+            font-weight: 500;
+            padding: 8px 0;
+            position: relative;
+        }
+        
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+        
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+        
+        .phone-cta {
+            background-color: var(--primary);
+            padding: 10px 20px;
+            border-radius: var(--border-radius-sm);
+            font-weight: 700;
+            white-space: nowrap;
+            transition: var(--transition);
+        }
+        
+        .phone-cta:hover {
+            background-color: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .mobile-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Mobile Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            right: -100%;
+            width: 320px;
+            height: 100vh;
+            background-color: var(--dark);
+            z-index: 1100;
+            padding: 30px;
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            box-shadow: -5px 0 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .mobile-menu.active {
+            right: 0;
+        }
+        
+        .mobile-menu-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .mobile-menu-close {
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        .mobile-nav-links {
+            list-style: none;
+            margin-bottom: auto;
+        }
+        
+        .mobile-nav-links li {
+            margin-bottom: 15px;
+        }
+        
+        .mobile-nav-links a {
+            color: white;
+            font-size: 1.1rem;
+            display: block;
+            padding: 12px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            transition: var(--transition);
+        }
+        
+        .mobile-nav-links a:hover {
+            color: var(--primary);
+            padding-left: 10px;
+        }
+        
+        .mobile-menu-footer {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .mobile-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .mobile-social a {
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .mobile-social a:hover {
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 1050;
+            opacity: 0;
+            visibility: hidden;
+            transition: var(--transition);
+        }
+        
+        .overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://cdn.whocanfixmycar.com/avatars/600/4659b6af55a4cb26bd6d8b2a533063c1e376027a24209b7bc3548816dd85244c.jpg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 180px 0 120px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 25px;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        /* Services Section */
+        .services {
+            background-color: var(--light);
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+        }
+        
+        .service-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .service-img {
+            height: 220px;
+            overflow: hidden;
+        }
+        
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+        
+        .service-card:hover .service-img img {
+            transform: scale(1.05);
+        }
+        
+        .service-content {
+            padding: 30px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .service-content h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+        
+        .service-content p {
+            flex-grow: 1;
+            margin-bottom: 20px;
+        }
+        
+        /* Google Properties Section */
+        .google-properties {
+            background-color: white;
+        }
+        
+        .properties-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+        
+        .property-main {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .property-side {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        
+        .embed-container {
+            background: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+        
+        .embed-container iframe {
+            display: block;
+            width: 100%;
+        }
+        
+        .property-card {
+            background: white;
+            border-radius: var(--border-radius);
+            padding: 25px;
+            box-shadow: var(--shadow);
+        }
+        
+        .property-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .property-card h3 i {
+            font-size: 1.5rem;
+        }
+        
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--light);
+        }
+        
+        .testimonial-container {
+            background-color: white;
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* Contact Section */
+        .contact {
+            background-color: var(--dark);
+            color: white;
+        }
+        
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        
+        .contact-info h2 {
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .contact-details {
+            margin-bottom: 40px;
+        }
+        
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        
+        .contact-icon {
+            color: var(--primary);
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+            margin-top: 3px;
+        }
+        
+        .contact-item h4 {
+            color: white;
+            margin-bottom: 5px;
+        }
+        
+        .contact-item p {
+            opacity: 0.8;
+            margin-bottom: 0;
+        }
+        
+        .contact-social {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .contact-social a {
+            color: white;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+        
+        .contact-social a:hover {
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .map-container {
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            height: 100%;
+        }
+        
+        .map-container iframe {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 400px;
+        }
+        
+        /* Footer */
+        footer {
+            background-color: var(--dark-light);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 70px 0 30px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+        
+        .footer-about img {
+            height: 50px;
+            margin-bottom: 20px;
+        }
+        
+        .footer-about p {
+            margin-bottom: 25px;
+            opacity: 0.8;
+        }
+        
+        .footer-social {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .footer-social a {
+            color: white;
+            font-size: 1.2rem;
+            transition: var(--transition);
+        }
+        
+        .footer-social a:hover {
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .footer-links h3, .footer-contact h3 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.2rem;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+        
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: var(--transition);
+        }
+        
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 15px;
+            opacity: 0.8;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1100px) {
+            .contact-container, .properties-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        
+        @media (max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+            }
+            
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .nav-desktop {
+                display: none;
+            }
+            
+            .mobile-toggle {
+                display: block;
+            }
+            
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .btn {
+                width: 100%;
+                max-width: 280px;
+            }
+            
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 40px;
+            }
+            
+            .section {
+                padding: 80px 0;
+            }
+        }
+        
+        @media (max-width: 576px) {
+            .hero {
+                padding: 150px 0 80px;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .service-card, .property-card {
+                padding: 25px;
+            }
+            
+            .testimonial-container {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <a href="/"><img src="https://gforcetyres.co.uk/wp-content/uploads/2022/09/gforce-logo.png" alt="G Force Tyres"></a>
+                <div class="logo-text">G Force Tyres<br><small>Aldershot Auto Specialists</small></div>
+            </div>
+            
+            <nav class="nav-desktop">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Our Services</a></li>
+                    <li><a href="#google-properties">Resources</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="tel:01252323077" class="phone-cta">01252 323077</a>
+            </nav>
+            
+            <button class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="logo-text">G Force Tyres</div>
+            <button class="mobile-menu-close" id="mobileMenuClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        
+        <ul class="mobile-nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Our Services</a></li>
+            <li><a href="#google-properties">Resources</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        
+        <div class="mobile-menu-footer">
+            <p>183 Ash Road, Aldershot GU12 4DD</p>
+            <p><a href="tel:01252323077">01252 323077</a></p>
+            <div class="mobile-social">
+                <a href="https://www.facebook.com/gforcetyresuk/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/gforcetyres/" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@Gforceautocare" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <h1>Expert Auto Services in Aldershot</h1>
+            <p>Your premier destination for comprehensive vehicle maintenance, professional MOT testing, tyre services, and reliable repairs. Experience exceptional service with transparent communication.</p>
+            <div class="hero-buttons">
+                <a href="tel:01252323077" class="btn btn-primary"><i class="fas fa-phone"></i> Call 01252 323077</a>
+                <a href="#google-properties" class="btn btn-outline"><i class="fas fa-tools"></i> View Services</a>
+                <a href="https://maps.app.goo.gl/a74gY93UVQ8oB65ZA" target="_blank" class="btn btn-outline"><i class="fas fa-map-marker-alt"></i> Find Our Location</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-title">Our Services</span>
+                <h2>Complete Vehicle Maintenance Solutions</h2>
+                <p class="section-subtitle">Professional automotive services designed to keep your vehicle performing at its best</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipMEG8P3cQ5iACEh9JbuTrIhAfiM1Haqmf34mVl9=s1360-w1360-h1020-rw" alt="Tyre Services">
+                    </div>
+                    <div class="service-content">
+                        <h3>Professional Tyre Services</h3>
+                        <p>Complete tyre solutions including expert fitting, precision balancing, and wheel alignment for all vehicle types. We offer comprehensive options from economy to premium brands.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipNV8POJIwJDiOv9OOrQblJMQnJEednax9PFQEwP=w141-h177-n-k-no-nu" alt="MOT Testing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Comprehensive MOT Testing</h3>
+                        <p>DVSA-approved MOT testing with thorough safety inspections and convenient retest options. We ensure your vehicle meets all legal requirements for road safety.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipOlBYi2nvPDt-mCf7kUi2Q_r_9zx2Rb5qs70i4m=s1360-w1360-h1020-rw" alt="Vehicle Servicing">
+                    </div>
+                    <div class="service-content">
+                        <h3>Vehicle Maintenance Services</h3>
+                        <p>Regular maintenance programs to optimize performance and extend vehicle lifespan. We follow manufacturer specifications using quality components and advanced diagnostics.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPxo6VnR1ljHlKmuAIfqhTTTKWdPQRQfpO-ukko=w141-h101-n-k-no-nu" alt="Brake Services">
+                    </div>
+                    <div class="service-content">
+                        <h3>Brake & Suspension Systems</h3>
+                        <p>Complete brake system inspections, professional repairs, and component replacements. Our technicians handle suspension and steering systems for optimal vehicle control.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipPCKefZz6kni90MHOnoWCw-zL2x7O5Z1EO7MwfK=s1360-w1360-h1020-rw" alt="Diagnostics">
+                    </div>
+                    <div class="service-content">
+                        <h3>Advanced Vehicle Diagnostics</h3>
+                        <p>State-of-the-art diagnostic services to identify and resolve complex vehicle issues. We utilize cutting-edge equipment for accurate problem detection and efficient solutions.</p>
+                    </div>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-img">
+                        <img src="https://lh3.googleusercontent.com/p/AF1QipNgT19Bw4jzwNeQJa0oMC188dObqzb44Ds-OaKl=w243-h174-n-k-no-nu" alt="General Repairs">
+                    </div>
+                    <div class="service-content">
+                        <h3>Expert Auto Repairs</h3>
+                        <p>Professional repair services for all vehicle makes and models. Our skilled technicians handle everything from minor adjustments to major overhauls with quality guarantees.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Properties Section -->
+    <section class="section google-properties" id="google-properties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-title">Resources & Information</span>
+                <h2>Complete Vehicle Service Center</h2>
+                <p class="section-subtitle">Access our comprehensive resources, service guides, and booking system</p>
+            </div>
+            
+            <div class="properties-grid">
+                <div class="property-main">
+                    <!-- Google Slides Presentation -->
+                    <div class="embed-container">
+                        <iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTmAy4BG0wnntXE8B9ARz9gAKV8UuXrMVrRCyL6oPYjmoBJ7Ahrcv4W9bf6dSp9e4B_-ekIt5nJ_VYO/pubembed?start=false&loop=false&delayms=3000" frameborder="0" width="100%" height="480" allowfullscreen="true"></iframe>
+                    </div>
+                    
+                    <!-- Google Drawing -->
+                    <div class="embed-container">
+                        <iframe src="https://docs.google.com/drawings/d/14XlOCH9Gh1r334Q-57LEQbv4xHeRPKfXZzdTWQe59wo/edit?usp=sharing" width="100%" height="480"></iframe>
+                    </div>
+                    
+                    <!-- Google Document -->
+                    <div class="embed-container">
+                        <iframe src="https://docs.google.com/document/d/e/2PACX-1vSAVoX24BUArE7KgKuzrFEFOR_gR_Nk-B-oasN81D-a_AlH9gmr5rVpBiIwPSaiF2cqJ1ADfft-1pHq/pub?embedded=true" width="100%" height="480"></iframe>
+                    </div>
+                </div>
+                
+                <div class="property-side">
+                    <!-- Google Sites Link -->
+                    <div class="property-card">
+                        <h3><i class="fas fa-globe"></i> Service Information Portal</h3>
+                        <p>Access our complete service portal for detailed information about all our automotive services, maintenance programs, and technical resources.</p>
+                        <a href="https://sites.google.com/view/gforcetyres/home" target="_blank" class="btn btn-primary" style="margin-top: 15px;">
+                            <i class="fas fa-external-link-alt"></i> Visit Service Portal
+                        </a>
+                    </div>
+                    
+                    <!-- Google Calendar -->
+                    <div class="embed-container">
+                        <iframe src="https://calendar.google.com/calendar/embed?src=eleanorofficial12%40gmail.com&ctz=Asia%2FKarachi" style="border:0" width="100%" height="300" frameborder="0" scrolling="no"></iframe>
+                    </div>
+                    
+                    <!-- Google My Maps -->
+                    <div class="embed-container">
+                        <iframe src="https://www.google.com/maps/d/embed?mid=1N5EB3FAWTWHLU_zLNPfhylXz54miRIQ&ehbc=2E312F" width="100%" height="300"></iframe>
+                    </div>
+                    
+                    <!-- Google Form -->
+                    <div class="property-card">
+                        <h3><i class="fas fa-calendar-check"></i> Schedule Your Service</h3>
+                        <p>Use our online booking system to schedule your next MOT, tyre service, or vehicle maintenance appointment with our expert technicians.</p>
+                        <a href="https://docs.google.com/forms/d/e/1FAIpQLSdGKHE_0FRInecE_Hu_n5V6tPdsb--leNp3QrAh9qTTBY7Prw/viewform" target="_blank" class="btn btn-primary" style="margin-top: 15px;">
+                            <i class="fas fa-edit"></i> Book Service Online
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-title">Testimonials</span>
+                <h2>Customer Experiences</h2>
+                <p class="section-subtitle">Hear from satisfied customers who have experienced our professional auto services</p>
+            </div>
+            
+            <div class="testimonial-container">
+                <script type="text/javascript" src="https://grwapi.net/widget.min.js" async></script>
+                <div class="review-widget_net" data-uuid="5bc32303-e3f7-47a1-8695-55e7e72fe081" data-template="2" data-lang="en" data-theme="light">Loading customer reviews...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-title">Contact Us</span>
+                <h2>Get In Touch</h2>
+                <p class="section-subtitle" style="color: rgba(255,255,255,0.8);">Visit our workshop or contact us to schedule your next service appointment</p>
+            </div>
+            
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Our Location & Contact Details</h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Our Workshop Address</h4>
+                                <p>183 Ash Road, Aldershot GU12 4DD, United Kingdom</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Contact Number</h4>
+                                <p><a href="tel:01252323077" style="color: white;">01252 323077</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Email Address</h4>
+                                <p><a href="mailto:info@gforcetyres.co.uk" style="color: white;">info@gforcetyres.co.uk</a></p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h4>Business Hours</h4>
+                                <p>Monday - Saturday: 8:30 AM - 6:00 PM<br>Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="https://www.facebook.com/gforcetyresuk/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/gforcetyres/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@Gforceautocare" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d4995.505858990171!2d-0.742632!3d51.242045

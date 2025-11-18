@@ -1,0 +1,860 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About G Force Tyres & MOT Services | Professional Auto Care in Aldershot</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #c8102e;
+            --primary-dark: #a00d25;
+            --primary-light: #f8e8ea;
+            --secondary: #2c3e50;
+            --accent: #3498db;
+            --light: #ecf0f1;
+            --dark: #2c3e50;
+            --text: #34495e;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text);
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+            color: white;
+            padding: 1rem 0;
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo i {
+            margin-right: 10px;
+            color: var(--primary);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 1.5rem;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            padding: 0.5rem 0;
+            position: relative;
+        }
+
+        nav ul li a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        nav ul li a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu {
+            display: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.9));
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 5rem 0;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        /* Main Content */
+        .main-content {
+            padding: 5rem 0;
+        }
+
+        .section {
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background-color: var(--primary);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .section-title p {
+            color: var(--text);
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text h3 {
+            font-size: 1.8rem;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            background: var(--light);
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .about-image i {
+            font-size: 4rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .image-placeholder {
+            color: var(--text);
+            font-size: 1.1rem;
+        }
+
+        /* Values Section */
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .value-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            text-align: center;
+            transition: var(--transition);
+        }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .value-icon {
+            width: 80px;
+            height: 80px;
+            background-color: var(--primary-light);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            color: var(--primary);
+            font-size: 2rem;
+        }
+
+        .value-card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+
+        /* Services Section */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            height: 120px;
+            background-color: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .service-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .service-info h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        /* Team Section */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+        }
+
+        .team-member {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: translateY(-5px);
+        }
+
+        .member-image {
+            height: 200px;
+            background: var(--light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+
+        .member-image i {
+            font-size: 4rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .member-info {
+            padding: 1.5rem;
+            text-align: center;
+        }
+
+        .member-info h3 {
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .member-role {
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 1rem;
+        }
+
+        /* Links Section */
+        .links-section {
+            background-color: var(--light);
+            padding: 4rem 0;
+        }
+
+        .links-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .links-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+        }
+
+        .links-card h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+
+        .links-card h3 i {
+            margin-right: 10px;
+            color: var(--primary);
+        }
+
+        .links-list {
+            list-style: none;
+        }
+
+        .links-list li {
+            margin-bottom: 0.8rem;
+            padding-bottom: 0.8rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .links-list li:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .links-list a {
+            color: var(--text);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+
+        .links-list a:hover {
+            color: var(--primary);
+            padding-left: 5px;
+        }
+
+        .links-list a i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 3rem 0 1.5rem;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: #ddd;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu {
+                display: block;
+            }
+            
+            nav ul {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: var(--secondary);
+                flex-direction: column;
+                padding: 1rem 0;
+                box-shadow: var(--shadow);
+            }
+            
+            nav ul.show {
+                display: flex;
+            }
+            
+            nav ul li {
+                margin: 0;
+                text-align: center;
+            }
+            
+            nav ul li a {
+                display: block;
+                padding: 0.8rem 0;
+            }
+            
+            .hero {
+                padding: 3rem 0;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .main-content {
+                padding: 3rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-car"></i>
+                    <span>G Force Tyres & MOT Services</span>
+                </div>
+                <nav>
+                    <ul id="navMenu">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#values">Our Values</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#links">Connect With Us</a></li>
+                    </ul>
+                    <div class="mobile-menu" id="mobileMenu">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>About G Force Tyres & MOT Services</h1>
+            <p>Your trusted automotive partner in Aldershot with years of experience in professional vehicle maintenance and repairs</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- About Section -->
+            <section class="section" id="about">
+                <div class="section-title">
+                    <h2>Our Story</h2>
+                    <p>Learn about our journey, mission, and the values that drive our success</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Trusted Auto Specialists in Aldershot</h3>
+                        <p>At G Force Tyres & MOT Services, we've been serving the Aldershot community with professional automotive services for years. Our journey began with a simple mission: to provide reliable, high-quality vehicle maintenance and repairs that our customers can trust.</p>
+                        <p>Our team of certified technicians brings extensive experience in all aspects of vehicle care, from routine MOT testing to complex diagnostics and repairs. We understand that your vehicle is essential to your daily life, which is why we treat every car with the care and attention it deserves.</p>
+                        <p>As a DVSA-approved MOT test centre, we take pride in our thorough inspections and commitment to road safety. Our state-of-the-art facility is equipped with the latest diagnostic tools and equipment, ensuring accurate assessments and efficient repairs.</p>
+                        <p>What sets us apart is our dedication to transparent communication and honest pricing. We believe in building lasting relationships with our customers through reliable service and expert advice you can count on.</p>
+                    </div>
+                    <div class="about-image">
+                        <i class="fas fa-car-mechanic"></i>
+                        <div class="image-placeholder">G Force Tyres Workshop</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Values Section -->
+            <section class="section" id="values">
+                <div class="section-title">
+                    <h2>Our Values</h2>
+                    <p>The principles that guide our work and define our company culture</p>
+                </div>
+                <div class="values-grid">
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>Quality & Safety</h3>
+                        <p>We never compromise on quality or safety. Every service we provide meets the highest standards to ensure your vehicle is safe and reliable.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Trust & Transparency</h3>
+                        <p>We believe in honest communication and transparent pricing. You'll always know exactly what work is needed and what it will cost.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Customer Focus</h3>
+                        <p>Our customers are at the heart of everything we do. We listen to your needs and provide solutions that work for you and your budget.</p>
+                    </div>
+                    
+                    <div class="value-card">
+                        <div class="value-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Expertise & Innovation</h3>
+                        <p>Our technicians stay current with the latest automotive technologies and repair techniques to provide the best possible service.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services Section -->
+            <section class="section" id="services">
+                <div class="section-title">
+                    <h2>Our Services</h2>
+                    <p>Comprehensive automotive solutions to keep your vehicle in peak condition</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tachometer-alt"></i>
+                        </div>
+                        <div class="service-info">
+                            <h3>MOT Testing</h3>
+                            <p>DVSA-approved MOT testing with comprehensive safety inspections and convenient retest options.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tire"></i>
+                        </div>
+                        <div class="service-info">
+                            <h3>Tyre Services</h3>
+                            <p>Professional tyre fitting, balancing, wheel alignment and puncture repairs for all vehicle types.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-tools"></i>
+                        </div>
+                        <div class="service-info">
+                            <h3>Vehicle Servicing</h3>
+                            <p>Complete maintenance services to optimize performance, improve fuel efficiency and extend vehicle lifespan.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-car-crash"></i>
+                        </div>
+                        <div class="service-info">
+                            <h3>Brake & Suspension</h3>
+                            <p>Professional brake system inspections, repairs and component replacements for optimal vehicle control.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Team Section -->
+            <section class="section" id="team">
+                <div class="section-title">
+                    <h2>Our Team</h2>
+                    <p>Meet the skilled professionals dedicated to keeping your vehicle in peak condition</p>
+                </div>
+                <div class="team-grid">
+                    <div class="team-member">
+                        <div class="member-image">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>MOT Specialists</h3>
+                            <div class="member-role">Certified Testers</div>
+                            <p>Our DVSA-approved MOT testers conduct thorough inspections to ensure your vehicle meets all legal requirements.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <i class="fas fa-user-cog"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>Tyre Technicians</h3>
+                            <div class="member-role">Fitting Experts</div>
+                            <p>Experienced in all aspects of tyre fitting, balancing, and wheel alignment for optimal performance and safety.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="team-member">
+                        <div class="member-image">
+                            <i class="fas fa-user-md"></i>
+                        </div>
+                        <div class="member-info">
+                            <h3>Diagnostic Experts</h3>
+                            <div class="member-role">Problem Solvers</div>
+                            <p>Using advanced diagnostic equipment to identify and resolve complex vehicle issues efficiently.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Links Section -->
+    <section class="links-section" id="links">
+        <div class="container">
+            <div class="section-title">
+                <h2>Connect With Us</h2>
+                <p>Find us across our online platforms and business listings</p>
+            </div>
+            <div class="links-container">
+                <div class="links-card">
+                    <h3><i class="fas fa-share-alt"></i> Social Media</h3>
+                    <ul class="links-list">
+                        <li><a href="https://www.facebook.com/gforcetyresuk/" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="https://www.instagram.com/gforcetyres/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        <li><a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank"><i class="fab fa-tiktok"></i> TikTok</a></li>
+                        <li><a href="https://www.youtube.com/@Gforceautocare" target="_blank"><i class="fab fa-youtube"></i> YouTube</a></li>
+                    </ul>
+                </div>
+                
+                <div class="links-card">
+                    <h3><i class="fas fa-globe"></i> Business Listings</h3>
+                    <ul class="links-list">
+                        <li><a href="https://www.blinx.biz/g-force-tyres-auto-centre" target="_blank"><i class="fas fa-external-link-alt"></i> Blinx Business Directory</a></li>
+                        <li><a href="https://www.localstar.org/g-force-tyres-auto-centre" target="_blank"><i class="fas fa-external-link-alt"></i> LocalStar Directory</a></li>
+                        <li><a href="https://www.globalbusinesslisting.org/g-force-tyres-auto-centre" target="_blank"><i class="fas fa-external-link-alt"></i> Global Business Listing</a></li>
+                        <li><a href="https://www.bunity.com/mobile-tyres-fitting" target="_blank"><i class="fas fa-external-link-alt"></i> Bunity Business Network</a></li>
+                        <li><a href="https://www.metriteweb.com/job/g-force-tyres-auto-centre-tyre-shop-vehicle-repairs-in-aldershot/" target="_blank"><i class="fas fa-external-link-alt"></i> Metrite Web Directory</a></li>
+                    </ul>
+                </div>
+                
+                <div class="links-card">
+                    <h3><i class="fas fa-map-marker-alt"></i> Contact Information</h3>
+                    <ul class="links-list">
+                        <li><a href="https://maps.app.goo.gl/a74gY93UVQ8oB65ZA" target="_blank"><i class="fas fa-map-pin"></i> 183 Ash Road, Aldershot GU12 4DD</a></li>
+                        <li><a href="tel:01252323077"><i class="fas fa-phone"></i> 01252 323077</a></li>
+                        <li><a href="mailto:info@gforcetyres.co.uk"><i class="fas fa-envelope"></i> info@gforcetyres.co.uk</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Mon-Sat: 8:30am - 6:00pm</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>G Force Tyres & MOT Services</h3>
+                    <p>Your trusted automotive partner in Aldershot providing professional MOT testing, tyre fitting, and comprehensive vehicle repairs.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/gforcetyresuk/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/gforcetyres/" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@g_force_tyres?lang=en" target="_blank"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://www.youtube.com/@Gforceautocare" target="_blank"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#values">Our Values</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#links">Connect With Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://maps.app.goo.gl/a74gY93UVQ8oB65ZA" target="_blank">183 Ash Road, Aldershot GU12 4DD</a></li>
+                        <li><a href="tel:01252323077">01252 323077</a></li>
+                        <li><a href="mailto:info@gforcetyres.co.uk">info@gforcetyres.co.uk</a></li>
+                        <li>Mon-Sat: 8:30am - 6:00pm</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 G Force Tyres & MOT Services. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenu = document.getElementById('mobileMenu');
+            const navMenu = document.getElementById('navMenu');
+            
+            mobileMenu.addEventListener('click', function() {
+                navMenu.classList.toggle('show');
+            });
+            
+            // Close mobile menu when clicking on a link
+            const navLinks = document.querySelectorAll('nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function() {
+                    navMenu.classList.remove('show');
+                });
+            });
+            
+            // Smooth scrolling for anchor links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
